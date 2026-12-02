@@ -4,93 +4,39 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "172.64.146.66",
-      "server_port": 443,
-      "uuid": "53580685-9d8b-42ca-9b84-c93765d9b952",
-      "tls": {
-        "enabled": true,
-        "server_name": "institutes-creativity-cards-affairs.trycloudflare.com",
-        "insecure": true
-      },
+      "server": "cf.0sm.com",
+      "server_port": 80,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/vl-53580685",
+        "path": "/ws",
         "headers": {
-          "Host": "institutes-creativity-cards-affairs.trycloudflare.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🌐 其他地区 (Other) 02 - xiaohe",
-      "server": "172.64.146.66",
-      "server_port": 443,
-      "uuid": "53580685-9d8b-42ca-9b84-c93765d9b952",
-      "tls": {
-        "enabled": true,
-        "server_name": "institutes-creativity-cards-affairs.trycloudflare.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl-53580685",
-        "headers": {
-          "Host": "institutes-creativity-cards-affairs.trycloudflare.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🌐 其他地区 (Other) 03 - xiaohe",
-      "server": "172.64.146.66",
-      "server_port": 443,
-      "uuid": "53580685-9d8b-42ca-9b84-c93765d9b952",
-      "tls": {
-        "enabled": true,
-        "server_name": "institutes-creativity-cards-affairs.trycloudflare.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl-53580685",
-        "headers": {
-          "Host": "institutes-creativity-cards-affairs.trycloudflare.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🌐 其他地区 (Other) 04 - xiaohe",
-      "server": "172.64.146.66",
-      "server_port": 443,
-      "uuid": "16e80f38-e97e-4b14-ba89-77d87a3e637f",
-      "tls": {
-        "enabled": true,
-        "server_name": "ex3r.qzz.io",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/sg-orcl",
-        "headers": {
-          "Host": "ex3r.qzz.io"
+          "Host": "vmess.lbw666.dpdns.org"
         }
       }
     },
     {
       "type": "vmess",
-      "tag": "🌐 其他地区 (Other) 05 - xiaohe",
-      "server": "104.17.147.222",
+      "tag": "🌐 其他地区 (Other) 02 - xiaohe",
+      "server": "cf.0sm.com",
+      "server_port": 80,
+      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "vmess.lbw666.dpdns.org"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🌐 其他地区 (Other) 03 - xiaohe",
+      "server": "188.114.99.137",
       "server_port": 80,
       "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
       "security": "auto",
@@ -109,9 +55,7 @@
         "auto",
         "🌐 其他地区 (Other) 01 - xiaohe",
         "🌐 其他地区 (Other) 02 - xiaohe",
-        "🌐 其他地区 (Other) 03 - xiaohe",
-        "🌐 其他地区 (Other) 04 - xiaohe",
-        "🌐 其他地区 (Other) 05 - xiaohe"
+        "🌐 其他地区 (Other) 03 - xiaohe"
       ]
     },
     {
@@ -120,9 +64,7 @@
       "outbounds": [
         "🌐 其他地区 (Other) 01 - xiaohe",
         "🌐 其他地区 (Other) 02 - xiaohe",
-        "🌐 其他地区 (Other) 03 - xiaohe",
-        "🌐 其他地区 (Other) 04 - xiaohe",
-        "🌐 其他地区 (Other) 05 - xiaohe"
+        "🌐 其他地区 (Other) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,13 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - xiaohe
-  server: dog-tw.kunlun01dns.com
-  port: 21037
+  server: 103.115.109.49
+  port: 443
   udp: true
-  type: vmess
-  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-  alterId: 0
-  cipher: auto
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%25253a
+  skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - xiaohe
   server: 156.245.236.104
   port: 59317
@@ -30,12 +30,12 @@ proxies:
   sni: vpn-tw-002.fastervpn.world
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - xiaohe
-  server: 103.115.109.49
-  port: 443
+  server: sclass-c2.catcat321.com
+  port: 20109
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 103.115.109.49
+  type: trojan
+  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
+  sni: sclass-c2.catcat321.com
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
