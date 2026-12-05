@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - xiaohe
-  server: chongshifei.cpminig.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 725704a8-9fac-4151-9457-54aa81791643
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: fFjDCruwsdPzvg-7qfLm2YXTyRBHxjKnQPi5cpfBlUA
-    short-id: 14751e1cad2250e9
-  servername: www.kasikornbank.com
-  client-fingerprint: chrome
-- name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -28,7 +15,7 @@ proxies:
     path: /zaya
     headers:
       Host: d18hybc8il36ui.cloudfront.net
-- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
   server: aisplay.ais.co.th
   port: 80
   udp: true
@@ -46,7 +33,6 @@ proxy-groups:
   - AUTO
   - 🇹🇭 泰国 (Thailand) 01 - xiaohe
   - 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,6 +40,5 @@ proxy-groups:
   proxies:
   - 🇹🇭 泰国 (Thailand) 01 - xiaohe
   - 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  - 🇹🇭 泰国 (Thailand) 03 - xiaohe
 rules:
 - MATCH,PROXIES
