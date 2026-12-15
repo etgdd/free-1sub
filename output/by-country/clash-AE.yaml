@@ -19,7 +19,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 03 - xiaohe
-  server: 217.60.132.11
+  server: 31.58.212.10
   port: 443
   udp: true
   type: vless
@@ -27,10 +27,10 @@ proxies:
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: c787e06189a11366
-  servername: fra.milas.top
-  client-fingerprint: firefox
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: eng.milas.top
+  client-fingerprint: chrome
 - name: 🇦🇪 阿联酋 (UAE) 04 - xiaohe
   server: 31.59.169.173
   port: 443
@@ -47,33 +47,32 @@ proxies:
   grpc-opts:
     grpc-service-name: grpc
 - name: 🇦🇪 阿联酋 (UAE) 05 - xiaohe
-  server: 95.174.68.188
-  port: 14430
+  server: 217.60.132.11
+  port: 443
   udp: true
   type: vless
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
-- name: 🇦🇪 阿联酋 (UAE) 06 - xiaohe
-  server: 103.112.70.144
-  port: 38812
-  udp: true
-  type: vless
-  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: OCIcRbrJ5Gp-N_gTIwU3q6obDrp3ziA9t5KPzUsTiSk
-    short-id: caf16a472b63e11b
-  servername: ae.jetstoreapp.ru
+    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
+    short-id: c787e06189a11366
+  servername: fra.milas.top
   client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 8b42df25bd3a
+- name: 🇦🇪 阿联酋 (UAE) 06 - xiaohe
+  server: 94.183.167.132
+  port: 443
+  udp: true
+  type: vless
+  uuid: d3fa843e-dcde-4759-9bd6-15db448a8edb
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: avhpG5sM0XxJoIqlU1HFjeS7RmlDUkJ0ctjotrfWuhE
+  servername: pl.onlysima.com
+  client-fingerprint: edge
 - name: 🇦🇪 阿联酋 (UAE) 07 - xiaohe
-  server: 84.235.244.108
+  server: uae.unixzone.us
   port: 22573
   udp: true
   type: vless
