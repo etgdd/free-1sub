@@ -22,7 +22,7 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 03 - xiaohe",
-      "server": "31.58.212.10",
+      "server": "31.58.212.162",
       "server_port": 443,
       "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
       "flow": "xtls-rprx-vision",
@@ -31,7 +31,7 @@
         "server_name": "eng.milas.top",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -43,25 +43,22 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 04 - xiaohe",
-      "server": "31.59.169.173",
+      "server": "31.58.212.10",
       "server_port": 443,
-      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
+      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "31-59-169-173.sslip.io",
+        "server_name": "eng.milas.top",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8",
-          "short_id": "f3893dce87b95694"
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
       }
     },
     {
@@ -88,22 +85,25 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 06 - xiaohe",
-      "server": "94.183.167.132",
+      "server": "31.59.169.173",
       "server_port": 443,
-      "uuid": "d3fa843e-dcde-4759-9bd6-15db448a8edb",
-      "flow": "xtls-rprx-vision",
+      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
       "tls": {
         "enabled": true,
-        "server_name": "pl.onlysima.com",
+        "server_name": "31-59-169-173.sslip.io",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "avhpG5sM0XxJoIqlU1HFjeS7RmlDUkJ0ctjotrfWuhE",
-          "short_id": ""
+          "public_key": "QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8",
+          "short_id": "f3893dce87b95694"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
@@ -113,11 +113,7 @@
       "server_port": 22573,
       "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
       "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "uae.unixzone.us"
-        }
+        "type": "ws"
       }
     },
     {
