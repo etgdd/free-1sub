@@ -66,6 +66,17 @@ proxies:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
+- name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
+  server: 8.213.195.38
+  port: 31674
+  udp: true
+  type: vmess
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
 proxy-groups:
 - name: PROXIES
   type: select
@@ -77,6 +88,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 04 - xiaohe
   - 🇹🇭 泰国 (Thailand) 05 - xiaohe
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,5 +100,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 04 - xiaohe
   - 🇹🇭 泰国 (Thailand) 05 - xiaohe
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 07 - xiaohe
 rules:
 - MATCH,PROXIES

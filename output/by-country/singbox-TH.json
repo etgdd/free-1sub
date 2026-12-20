@@ -81,6 +81,18 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 (Thailand) 07 - xiaohe",
+      "server": "8.213.195.38",
+      "server_port": 31674,
+      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/111"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -90,7 +102,8 @@
         "🇹🇭 泰国 (Thailand) 03 - xiaohe",
         "🇹🇭 泰国 (Thailand) 04 - xiaohe",
         "🇹🇭 泰国 (Thailand) 05 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 06 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 06 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 07 - xiaohe"
       ]
     },
     {
@@ -102,7 +115,8 @@
         "🇹🇭 泰国 (Thailand) 03 - xiaohe",
         "🇹🇭 泰国 (Thailand) 04 - xiaohe",
         "🇹🇭 泰国 (Thailand) 05 - xiaohe",
-        "🇹🇭 泰国 (Thailand) 06 - xiaohe"
+        "🇹🇭 泰国 (Thailand) 06 - xiaohe",
+        "🇹🇭 泰国 (Thailand) 07 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
