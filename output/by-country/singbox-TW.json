@@ -22,7 +22,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 03 - xiaohe",
-      "server": "136.176.200.6",
+      "server": "136.176.200.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -35,6 +35,19 @@
     {
       "type": "vmess",
       "tag": "🇹🇼 中国台湾 (Taiwan) 04 - xiaohe",
+      "server": "136.176.200.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
       "server": "136.176.200.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -47,22 +60,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - xiaohe",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
       "server": "136.176.200.17",
       "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
-      "server": "136.176.200.15",
-      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -100,19 +100,31 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3",
+        "server_name": "https://t.me/oneclickvpnkeys",
         "insecure": true
       }
     },
     {
       "type": "hysteria2",
       "tag": "🇹🇼 中国台湾 (Taiwan) 09 - xiaohe",
-      "server": "160.187.100.109",
+      "server": "vpn-tw-002.fastervpn.world",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "127.0.0.1",
+        "server_name": "whatsapp.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 10 - xiaohe",
+      "server": "sclass-01.catcat321.com",
+      "server_port": 20044,
+      "password": "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9",
+      "tls": {
+        "enabled": true,
+        "server_name": "sclass-01.catcat321.com",
         "insecure": true
       }
     },
@@ -129,7 +141,8 @@
         "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 09 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 09 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 10 - xiaohe"
       ]
     },
     {
@@ -144,7 +157,8 @@
         "🇹🇼 中国台湾 (Taiwan) 06 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 07 - xiaohe",
         "🇹🇼 中国台湾 (Taiwan) 08 - xiaohe",
-        "🇹🇼 中国台湾 (Taiwan) 09 - xiaohe"
+        "🇹🇼 中国台湾 (Taiwan) 09 - xiaohe",
+        "🇹🇼 中国台湾 (Taiwan) 10 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
