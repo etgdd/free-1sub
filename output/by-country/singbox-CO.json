@@ -22,26 +22,6 @@
     {
       "type": "vless",
       "tag": "🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe",
-      "server": "91.107.255.199",
-      "server_port": 330,
-      "uuid": "9f850a66-14c6-408e-ad8e-5870aba52d9a",
-      "tls": {
-        "enabled": true,
-        "server_name": "updates.cdn-apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg",
-          "short_id": "f4a7307502937fdc"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe",
       "server": "78.105.114.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -61,8 +41,34 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe",
+      "server": "78.105.114.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe",
+      "server": "78.105.114.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇴 哥伦比亚 (Colombia) 06 - xiaohe",
       "server": "78.105.114.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -82,32 +88,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 06 - xiaohe",
-      "server": "78.105.114.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe",
-      "server": "78.105.114.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -117,8 +97,7 @@
         "🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe",
         "🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe",
         "🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 06 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe"
+        "🇨🇴 哥伦比亚 (Colombia) 06 - xiaohe"
       ]
     },
     {
@@ -130,8 +109,7 @@
         "🇨🇴 哥伦比亚 (Colombia) 03 - xiaohe",
         "🇨🇴 哥伦比亚 (Colombia) 04 - xiaohe",
         "🇨🇴 哥伦比亚 (Colombia) 05 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 06 - xiaohe",
-        "🇨🇴 哥伦比亚 (Colombia) 07 - xiaohe"
+        "🇨🇴 哥伦比亚 (Colombia) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
