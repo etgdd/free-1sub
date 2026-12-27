@@ -6,7 +6,7 @@
     {
       "type": "vless",
       "tag": "🇮🇩 印尼 (Indonesia) 01 - xiaohe",
-      "server": "kozel.cc.cd",
+      "server": "104.21.9.150",
       "server_port": 443,
       "uuid": "3b01a777-55e7-49f6-8637-d94ee69607c6",
       "tls": {
@@ -20,7 +20,7 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/118.151.222.66=17317",
+        "path": "/118.151.222.66=17317fp=chrome",
         "headers": {
           "Host": "kozel.cc.cd"
         }
@@ -58,7 +58,7 @@
     {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 04 - xiaohe",
-      "server": "87.229.48.6",
+      "server": "87.229.48.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -71,8 +71,8 @@
     {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 05 - xiaohe",
-      "server": "87.229.48.17",
-      "server_port": 1270,
+      "server": "87.229.48.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -93,7 +93,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -118,8 +118,8 @@
     {
       "type": "vmess",
       "tag": "🇮🇩 印尼 (Indonesia) 08 - xiaohe",
-      "server": "87.229.48.15",
-      "server_port": 11371,
+      "server": "87.229.48.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -131,17 +131,14 @@
     {
       "type": "vless",
       "tag": "🇮🇩 印尼 (Indonesia) 09 - xiaohe",
-      "server": "23.27.98.35",
-      "server_port": 443,
-      "uuid": "d50a4001-5263-4e79-be17-9a8e39aa2bcc",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "ins.burmy.xyz",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+      "server": "168.110.215.172",
+      "server_port": 8443,
+      "uuid": "00f9eb23-97a7-45c2-84f5-2e977eb61a51",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "168.110.215.172"
         }
       }
     },
