@@ -32,15 +32,16 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇨🇿 捷克 (Czech) 04 - xiaohe
-  server: arubcheck2.footballfantasyforum.com
-  port: 8443
+  server: 91.146.124.8
+  port: 1270
   udp: true
-  type: vless
-  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: arubcheck2.footballfantasyforum.com
+  servername: xmfhlpy.com
   skip-cert-verify: false
-  client-fingerprint: chrome
 - name: 🇨🇿 捷克 (Czech) 05 - xiaohe
   server: 91.146.124.7
   port: 52014
@@ -55,31 +56,15 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇨🇿 捷克 (Czech) 06 - xiaohe
-  server: 91.146.124.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇨🇿 捷克 (Czech) 07 - xiaohe
-  server: 91.199.147.41
-  port: 443
+  server: arubcheck2.footballfantasyforum.com
+  port: 8443
   udp: true
   type: vless
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  uuid: 01446051-b2fc-4f3d-a85c-7c211e6d5da9
   tls: true
-  servername: mhox6xz96zge3qv5hisufj9b.pages.dev
+  servername: arubcheck2.footballfantasyforum.com
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome
-    headers:
-      Host: mhox6xz96zge3qv5hisufj9b.pages.dev
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -91,7 +76,6 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 04 - xiaohe
   - 🇨🇿 捷克 (Czech) 05 - xiaohe
   - 🇨🇿 捷克 (Czech) 06 - xiaohe
-  - 🇨🇿 捷克 (Czech) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -103,6 +87,5 @@ proxy-groups:
   - 🇨🇿 捷克 (Czech) 04 - xiaohe
   - 🇨🇿 捷克 (Czech) 05 - xiaohe
   - 🇨🇿 捷克 (Czech) 06 - xiaohe
-  - 🇨🇿 捷克 (Czech) 07 - xiaohe
 rules:
 - MATCH,PROXIES
