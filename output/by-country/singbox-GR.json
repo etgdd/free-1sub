@@ -6,21 +6,21 @@
     {
       "type": "vless",
       "tag": "🇬🇷 希腊 (Greece) 01 - xiaohe",
-      "server": "85.90.197.220",
+      "server": "217.12.194.217",
       "server_port": 443,
-      "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
+      "uuid": "b15a7cb2-c3eb-4334-8050-f08e7c5dc4a5",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4",
-          "short_id": "94acb54627612d43"
+          "public_key": "vZO734nnntJznVMUaKMXOVWp5g7MMb2qAX0HSSYlZxg",
+          "short_id": "f4f407b71158930d"
         }
       }
     },
@@ -93,6 +93,27 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇬🇷 希腊 (Greece) 06 - xiaohe",
+      "server": "85.90.197.220",
+      "server_port": 443,
+      "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4",
+          "short_id": "94acb54627612d43"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -101,7 +122,8 @@
         "🇬🇷 希腊 (Greece) 02 - xiaohe",
         "🇬🇷 希腊 (Greece) 03 - xiaohe",
         "🇬🇷 希腊 (Greece) 04 - xiaohe",
-        "🇬🇷 希腊 (Greece) 05 - xiaohe"
+        "🇬🇷 希腊 (Greece) 05 - xiaohe",
+        "🇬🇷 希腊 (Greece) 06 - xiaohe"
       ]
     },
     {
@@ -112,7 +134,8 @@
         "🇬🇷 希腊 (Greece) 02 - xiaohe",
         "🇬🇷 希腊 (Greece) 03 - xiaohe",
         "🇬🇷 希腊 (Greece) 04 - xiaohe",
-        "🇬🇷 希腊 (Greece) 05 - xiaohe"
+        "🇬🇷 希腊 (Greece) 05 - xiaohe",
+        "🇬🇷 希腊 (Greece) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
